@@ -6,11 +6,11 @@
 
 Writing, coding, translation, research, and problem-solving — brought together in one web app powered by Google Gemini.
 
-[**Open AI Toolkit ↗**]([https://aitoolkit.ai.studio/](https://aitoolkit.ai.studio/)) · [**Latest release**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases/latest) · [**Feedback & issues**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/issues)
+[**Open AI Toolkit ↗**]((https://aitoolkit.ai.studio/)) · [**Latest release**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases/latest) · [**Feedback & issues**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/issues)
 
 [![Latest release](https://img.shields.io/github/v/release/kpssisccool/AI-toolkit---Powered-by-Gemini?display_name=tag&sort=semver)](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases)
 [![Powered by Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4)](https://ai.google.dev/gemini-api/docs)
-[![Platform](https://img.shields.io/badge/platform-Web%20app-5865F2)]([https://aitoolkit.ai.studio/](https://aitoolkit.ai.studio/))
+[![Platform](https://img.shields.io/badge/platform-Web%20app-5865F2)]((https://aitoolkit.ai.studio/))
 [![License](https://img.shields.io/badge/license-Proprietary-red)](LICENSE)
 
 </div>
@@ -46,7 +46,7 @@ A little more about each one:
 
 ## Start in seconds
 
-1. [Open AI Toolkit]([https://aitoolkit.ai.studio/](https://aitoolkit.ai.studio/)).
+1. [Open AI Toolkit]((https://aitoolkit.ai.studio/)).
 2. Choose a tool from the sidebar.
 3. Enter your prompt and run it.
 
@@ -63,7 +63,7 @@ Useful links:
 
 | Resource | Link |
 |---|---|
-| **Live application** | [aitoolkit.ai.studio](https://aitoolkit.ai.studio/) |
+| **Live application** | (https://aitoolkit.ai.studio/) |
 | **GitHub repository** | [View the project](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini) |
 | **Latest release** | [What's new](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases/latest) |
 | **Release history** | [All versions](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases) |
