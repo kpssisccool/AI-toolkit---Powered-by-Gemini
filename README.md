@@ -74,7 +74,7 @@ When reporting a problem, include the tool you were using, what happened, and th
 
 ## About this repository
 
-AI Toolkit is delivered as a hosted web application. This repository contains the project's documentation and licence; it does not include the application source code or a local build setup.
+AI Toolkit is delivered as a hosted web application. Hence Updates are Provided as Continuous-Innovation instead of a fixed update.
 
 AI Toolkit is an independent project, not an official Google product. It uses Google Gemini to generate responses. AI-generated content can be inaccurate or incomplete, so check important information before relying on it.
 
