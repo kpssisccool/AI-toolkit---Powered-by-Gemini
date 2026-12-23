@@ -6,7 +6,7 @@
 
 Writing, coding, translation, research, and problem-solving — brought together in one web app powered by Google Gemini.
 
-[**Open AI Toolkit ↗**](https://aitoolkit.ai.studio)) · [**Latest release**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases/latest) · [**Feedback & issues**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/issues)
+[**Open AI Toolkit ↗**](https://aitoolkit.ai.studio) · [**Latest release**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases/latest) · [**Feedback & issues**](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/issues)
 
 [![Latest release](https://img.shields.io/github/v/release/kpssisccool/AI-toolkit---Powered-by-Gemini?display_name=tag&sort=semver)](https://github.com/kpssisccool/AI-toolkit---Powered-by-Gemini/releases)
 [![Powered by Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4)](https://ai.google.dev/gemini-api/docs)
